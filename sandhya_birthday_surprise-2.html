@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#fff0f6">
+<title>For Sandhya 💗</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;padding:22px;background:linear-gradient(145deg,#fff6fa,#f8e4f0,#eee7ff);font-family:system-ui,-apple-system,sans-serif;color:#65445a;display:grid;place-items:center;overflow-x:hidden}body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.4;background-image:radial-gradient(#fff 1.5px,transparent 1.5px);background-size:28px 28px}.float{position:fixed;z-index:0;font-size:24px;opacity:.65;animation:float 7s ease-in-out infinite;pointer-events:none}.a{top:8%;left:7%}.b{top:18%;right:8%;animation-delay:2s}.c{bottom:12%;left:10%;animation-delay:3s}.d{bottom:8%;right:9%;animation-delay:1s}@keyframes float{50%{transform:translateY(-18px) rotate(12deg)}}main{position:relative;z-index:1;width:min(100%,680px);padding:clamp(24px,5vw,48px);text-align:center;background:#fffafded;border:1px solid white;border-radius:30px;box-shadow:0 20px 65px #c77c9c35}.tag{display:inline-block;padding:8px 15px;border-radius:30px;background:#ffe5ef;color:#b85e83;font-size:11px;font-weight:800;letter-spacing:2px}.art{font-size:72px;margin:18px}h1{font:normal clamp(42px,9vw,66px) Georgia,serif;color:#a94f76;margin:12px 0}p{line-height:1.7;color:#987387}.count{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin:28px 0}.unit{padding:14px 3px;background:#fff0f5;border:1px solid #f8d5e2;border-radius:16px}.num{display:block;font-size:clamp(25px,6vw,38px);font-weight:800;color:#bd6488;font-variant-numeric:tabular-nums}.lbl{font-size:9px;letter-spacing:1px}button{border:0;border-radius:30px;padding:15px 24px;background:linear-gradient(110deg,#ef9fbd,#d9a9e9);color:#60394e;font-weight:800;font-size:14px;cursor:pointer;box-shadow:0 8px 20px #d98eae55}button:disabled{opacity:.55;cursor:not-allowed}#letter{display:none;text-align:left;margin-top:25px;padding:24px;background:#fff4f8;border:1px dashed #e8a6c0;border-radius:20px;line-height:1.9;white-space:pre-line;animation:appear .8s ease}@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}#letter h2{text-align:center;color:#b45d82;font:normal 29px Georgia,serif}.love{text-align:center;color:#bd6488;font-size:clamp(23px,5vw,32px);font-weight:800;margin:18px 0}.sign{text-align:center;color:#b45d82;font:22px Georgia,serif}small{display:block;color:#b18b9e;margin-top:25px}@media(max-width:420px){body{padding:12px}.count{gap:5px}.unit{padding:12px 2px}}
+</style></head>
+<body><div class="float a">♡</div><div class="float b">✿</div><div class="float c">✨</div><div class="float d">♡</div>
+<main><span class="tag">A LITTLE SURPRISE FOR YOU</span><div class="art">🎀</div><h1>Hey, Sandhya!</h1><p>A tiny page, a big birthday wish, and a little message saved just for you. 💗</p>
+<section id="countdown"><div class="count"><div class="unit"><span class="num" id="days">--</span><span class="lbl">DAYS</span></div><div class="unit"><span class="num" id="hours">--</span><span class="lbl">HOURS</span></div><div class="unit"><span class="num" id="minutes">--</span><span class="lbl">MINUTES</span></div><div class="unit"><span class="num" id="seconds">--</span><span class="lbl">SECONDS</span></div></div><button id="open" disabled>YOUR LETTER IS WAITING 💌</button><p id="hint">Your birthday letter unlocks on 1 January at midnight (India time).</p></section>
+<section id="letter"><h2>Happy Birthday, Sandhya! 🎂</h2>
+First of all wish you many many happy returns of the day dear🫶❤️
+
+You're my lovely friend 🫠
+You bring happiness in my life ❤️🧿
+
+I know that you doesn't like me but when you come in our school from then I fall in love with you 🫶❤️
+
+When I talk to you my day goes better 😌
+
+I hope that you will not share this message to somebody else 🤞
+
+And lastly I want to say you something
+<div class="love">I LOVE YOU 🫶❤️‍🩹</div>
+Please do not share this message to somebody else 🥺🤞
+<p class="sign">HAPPY BIRTHDAY MY **** 👑❤️</p></section>
+<small>Made with care, just for Sandhya ✨</small></main>
+<script>
+const target=new Date('2027-01-01T00:00:00+05:30');
+function tick(){const ms=target.getTime()-Date.now();if(ms<=0){document.getElementById('countdown').style.display='none';document.getElementById('letter').style.display='block';return}const v=[Math.floor(ms/86400000),Math.floor(ms/3600000)%24,Math.floor(ms/60000)%60,Math.floor(ms/1000)%60];['days','hours','minutes','seconds'].forEach((id,i)=>document.getElementById(id).textContent=String(v[i]).padStart(2,'0'))}tick();setInterval(tick,1000);
+</script></body></html>
